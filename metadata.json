@@ -1,0 +1,6 @@
+{
+  "name": "FreshFeed",
+  "description": "Smart and diverse video recommendation platform powered by TF-IDF cosine similarity and MMR diversity re-ranking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
